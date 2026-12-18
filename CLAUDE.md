@@ -61,7 +61,7 @@ dotnet build src/MQTTnet.TestApp.WinForm.sln
 dotnet test src/MQTTnet.TestApp.WinForm.sln
 ```
 
-- Single target framework `net10.0-windows` in both projects, no multi-targeting.
+- Single target framework `net11.0-windows` in both projects, no multi-targeting.
   `RuntimeIdentifiers` is `win-x64` in the application.
 - All build properties live directly in the two `.csproj` files and are duplicated there. There is
   **no** `Directory.Build.props` in this repository.
