@@ -1,6 +1,5 @@
 # Change history
 
-* **Version 1.0.10.0 (2026-12-18)** : Updated the NuGet packages and moved to Net 11.0.
 * **Version 1.0.9.0 (2026-12-18)** : Updated the NuGet packages and moved to Net 11.0.
 * **Version 1.0.8.0 (2026-08-13)** : Updated nuget packages, moved to Net 10.0, enabled the default endpoint of the built in broker so that it is reachable at all, added error handling to the button handlers, added a test project.
 * **Version 1.0.7.0 (2025-01-07)** : Updated Nuget packages, added audit mode, moved to Net9.0.
